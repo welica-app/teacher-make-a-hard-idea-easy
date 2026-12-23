@@ -1,0 +1,25 @@
+PART 3: FIRST QUESTIONS
+
+Open this file only after you have saved V1, the first version of your explanation.
+
+A pupil aged 12 might ask these questions. Look for the answers in V1.
+
+Q01. When I get an answer to a division, how do the numbers fit together in a multiplication check?
+
+Q02. Can you show me that check on a normal division, where we are not dividing by zero?
+
+Q03. What happens when I multiply a number by zero? Does it matter which number I pick?
+
+Q04. If I guess an answer to 4÷0, what must my guess do to pass the check?
+
+Q05. Why can't I find an answer to 4÷0 if I keep trying?
+
+Q06. If I guess an answer to 0÷0, what must my guess do to pass the check?
+
+Q07. Why does 0÷0 not have a proper answer?
+
+Q08. What is 0÷4, and how do I know?
+
+Q09. Is "undefined" just another way to say zero?
+
+Q10. My friend says that dividing by zero gives infinity. Is that right?

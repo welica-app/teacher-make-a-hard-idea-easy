@@ -1,0 +1,23 @@
+FIRST QUESTIONS
+
+Open this file only after you save V1, the first version of your explanation. The questions are about the practice forecast.
+
+Q01. Which place is this forecast about?
+
+Q02. Which day and times is it about?
+
+Q03. How much rain has to fall, and where and when, for it to count?
+
+Q04. What does the 70% tell me?
+
+Q05. What does the other 30% mean?
+
+Q06. Does 70% mean it will rain for most of the three hours?
+
+Q07. Does it mean 70% of the streets will get rain?
+
+Q08. Does 70% tell me how hard it will rain, or exactly how much will fall?
+
+Q09. If it stays dry, does that prove the 70% was wrong?
+
+Q10. If there were ten forecasts like this, would it rain in exactly seven of them?

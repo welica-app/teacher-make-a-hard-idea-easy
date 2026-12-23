@@ -1,0 +1,24 @@
+PART 4: NEW KEYS
+Open this file only after you have tried the marking yourself.
+
+For each question, point to a sentence in the explanation that gives the rule or reason. Do not ask for the new case itself.
+
+Q11. Needs: both balls are at the same level under the matched conditions.
+Also accept: neither ball is ahead while both are falling.
+Point to: a sentence saying that they stay level or fall together.
+
+Q12. Needs: an earlier start changes the landing time on a shared clock, even if both falls last equally long.
+Also accept: the ball released earlier can land first.
+Point to: a sentence saying that both must be let go at the same time to land together.
+
+Q13. Needs: air resistance could make them land at different times.
+Also accept: gravity is no longer the only thing that matters.
+Point to: a sentence saying that the rule needs little air resistance, or that air can change the result.
+
+Q14. Needs: objects of different mass can land together when air resistance is small enough to ignore and their starts match.
+Also accept: the Moon has almost no air, so drag does not matter in this case.
+Point to: the sentence or sentences giving the rule for heavy and light objects, with its start and air conditions.
+
+Q15. Needs: their starting speeds must be equal. Equal starting speeds and the same change of speed each second give equal speeds.
+Also accept: the same acceleration does not by itself remove a difference in starting speed.
+Point to: a sentence saying that both start still and speed up at the same rate.

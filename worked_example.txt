@@ -1,0 +1,25 @@
+WORKED EXAMPLE
+Why does metal feel cooler than wood? Only read this example. Do not heat metal or touch hot metal.
+
+Takeaway. A metal spoon and a wooden spoon can have the same temperature. Metal feels cooler because it takes heat from your hand faster.
+Pupils already know that heat moves from warmer things to cooler things.
+1. Both spoons reached the temperature of the same cool room.
+2. Your hand is warmer than the spoons.
+3. Heat moves from your hand into either spoon.
+4. Heat moves away faster through metal. Heat moving through a material is called conduction.
+5. Your skin cools faster on metal.
+Step 2 comes before step 3 because the temperatures explain which way heat moves.
+
+[Show: arrows from each hand to a spoon. Use a thicker arrow for metal.]
+1. Both spoons reached the same temperature.
+2. The thicker arrow shows heat leaving your hand faster.
+3. What would a thermometer show for each spoon before you touched it?
+[Pause: 5 seconds]
+
+Test. Do both spoons have the same temperature? Line 1 answers this with "Both spoons reached". What is the name for heat moving through a material? The script does not say, so this is a gap.
+Revision. Say “Heat moving through a material is called conduction.” Then ask the question again with the new recording.
+Limit. If the metal is hotter than your hand, heat moves into your hand.
+
+Sources
+https://www.exploratorium.edu/snacks/cold-metal
+https://openstax.org/books/college-physics/pages/14-5-conduction

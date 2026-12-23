@@ -1,0 +1,10 @@
+PART 4: NEW QUESTIONS
+Open this file only after you have saved V2.
+
+Some questions use a new case. Your explanation does not need to mention that case. It needs to give a rule or reason that answers the question. Point to that sentence.
+
+Q11. I am sketching both balls midway through their fall. They started in the same way, and the air hardly matters. Should I draw one lower than the other?
+Q12. I let go of one ball a little before the other, from the same height. Must they still land at the same moment?
+Q13. One object is a ball. The other has a wide, flat shape, and the air pushes on it strongly. Must they land together?
+Q14. A hammer and a feather were let go together on the Moon, from the same height. Why could they land together?
+Q15. Both balls gain the same amount of speed each second. What else must match for their speeds to be equal?

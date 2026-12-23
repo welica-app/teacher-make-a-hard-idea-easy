@@ -1,0 +1,28 @@
+PART 4: NEW KEYS
+Open this file after you try the marking yourself.
+For each question, point to the sentence in V2 that teaches the reason or rule. The words do not need to match.
+
+Q11
+Must say: the north tilts away and gets winter.
+Also accept: Half an orbit later, the axis still points the same way in space. The north now tilts away from the Sun and has winter.
+Look for: a sentence about the axis direction staying the same, or about tilting away.
+
+Q12
+Must say: there is less concentrated energy per area when light hits at a slant.
+Also accept: the same energy is spread more thinly.
+Look for: a sentence about how light spreads.
+
+Q13
+Must say: southern days are shorter than in southern summer.
+Also accept: the southern half gets less daylight each day.
+Look for: a sentence about day length in the half that tilts away.
+
+Q14
+Must say: the drawing shows the same lean, with a different light angle, a different day length, or both. Its distances are not to scale.
+Also accept: An unscaled sketch with tilted, parallel axes can show why the sunlight angle or day length changes. It cannot show actual sizes or distances.
+Look for: a sentence about what the drawing shows and its limits.
+
+Q15
+Must say: both sides are effectively the same distance from the Sun, but different angles and daylight can produce opposite seasons.
+Also accept: Tilt gives one half more direct sunlight and longer days, so it can be summer there while it is winter in the other half.
+Look for: a sentence that says tilt, not distance, is the main cause.

@@ -1,0 +1,20 @@
+NEW KEYS
+
+Open this file only after you have tried the marking for Q11 to Q15. For each question, point to the part of the explanation that teaches the rule. The words do not have to match.
+
+Q11. Needs: 70% is the chance of at least 1 mm at the gate during the window. At 0.6 mm, it falls short and fits the other 30%.
+Point to: the amount rule and both chances.
+
+Q12. Needs: yes, it reaches at least 1 mm.
+Also accept: 1 mm meets the rule.
+Point to: the rule of at least 1 mm.
+
+Q13. Needs: no, the rain is outside the forecast window.
+Also accept: the time is wrong, even though the place and amount are right.
+Point to: the window of 12:00 to 15:00.
+
+Q14. Needs: 71 fits. If the forecasts work well, expect about 70 cases with rain that counts. The count can vary.
+Point to: the expected share across many cases.
+
+Q15. Needs: each is a 70% chance of at least 1 mm at the gate in its own time window.
+Point to: the event, place and time window.

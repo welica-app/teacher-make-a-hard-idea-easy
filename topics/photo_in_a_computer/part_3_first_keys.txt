@@ -1,0 +1,32 @@
+PART 3: FIRST KEYS
+Open after attempting the marking. Judge the evidence in the explanation. The words do not need to match.
+
+Q01. Needs: a single position or square in the grid.
+Also accept: one small picture element.
+
+Q02. Needs: width is the number of columns and height is the number of rows, in pixels.
+Also accept: across then down, both counted in pixels.
+
+Q03. Needs: width times height. This is six if the 3 × 2 grid is used.
+Also accept: counting all the cells, such as 3 + 3.
+
+Q04. Needs: one number stands for one shade, using the given key.
+Also accept: a number code for the colour of each cell.
+
+Q05. Needs: the same shade values in different positions can make a different picture.
+Also accept: it matters which cell each shade is in.
+
+Q06. Needs: the arrangement is rebuilt from the dimensions, order, numbers and known key.
+Also accept: the grid is laid out and each spot is given its shade.
+
+Q07. Needs: changing one value changes the matching pixel in this simple model.
+Also accept: same grid, one shade changes.
+
+Q08. Needs: the width decides where the next row starts, when the reading order is fixed.
+Also accept: without the width or number of rows, the grid shape is unclear.
+
+Q09. Needs: finer values, or combinations such as amounts of red, green and blue.
+Also accept: colour codes can show many more colours than this example.
+
+Q10. Needs: some files hold encoded or compressed data, not a raw value for each pixel.
+Also accept: there is a grid after decoding, even if the storage is different.

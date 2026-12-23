@@ -1,0 +1,41 @@
+WHAT A 70% CHANCE OF RAIN MEANS
+
+The forecast in this file is made up for practice.
+
+GOAL
+The pupil can read 70% as the chance that one agreed event happens, at one place, between two stated times.
+
+WHAT THE PUPIL NEEDS TO KNOW FIRST
+- Chance: how likely an event is.
+- 70%: 7 out of 10 on the scale used for chance.
+- Forecast window: the time between a stated start and a stated end.
+- Measurable rain: enough rain to reach the amount we agreed to count.
+
+THE PRACTICE FORECAST
+- Place: the school gate
+- Window: Tuesday, 12:00 to 15:00
+- Rain that counts: at least 1 mm in total during the window
+- Chance: 70%
+
+TEACHING FACTS
+- The 70% is the chance that at least 1 mm of rain falls at the school gate during the window.
+- The other 30% is the chance that less than 1 mm falls there during the window. This includes no rain at all.
+- The 70% does not tell us how long it will rain, how much of an area will get wet or how hard it will rain. It is also not a promise.
+- A dry result can happen when the chance of rain is 70%. One result cannot show whether a forecast is good. We need to check many similar forecasts.
+- Forecasts are well calibrated when, over many cases, events happen about as often as the forecasts say. For many similar, well-calibrated 70% forecasts, we expect the event about 7 times in 10. The count can be different in any one set of 10.
+
+COMMON WRONG IDEA
+"It will rain for 70% of the time, or across 70% of the area."
+
+LIMITS OF THE EXAMPLE
+Imagining many similar forecasts helps to show what we expect over time. It cannot tell us which windows will be wet, or promise exactly seven wet windows out of ten. The 1 mm rule is made up and applies only to this exercise.
+
+CHECK YOURSELF
+Question: Imagine many similar forecasts that each give a 70% chance of rain, but rain that counts happens in only about half of the cases. Does rain happen about as often as the forecasts say it should?
+Answer: No, because the forecasts say rain should happen in about 70 out of 100 cases, and about half is clearly less than that.
+
+SOURCES
+- US National Weather Service, What Does Probability of Precipitation Mean?
+  https://www.weather.gov/lmk/pops
+- Met Office, What does this forecast mean?
+  https://weather.metoffice.gov.uk/guides/what-does-this-forecast-mean

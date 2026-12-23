@@ -1,0 +1,32 @@
+SCORE SHEET
+Use one copy per test. Keep its section. First test: Q01 to Q10. Retest: Q01 to Q15.
+
+Copy a row per question:
+Q__ | Short question cue | Sentence number and opening words, or gap | 0 or 1
+
+Use as many sentences as needed. Try all rows before opening any keys for this test. Give 1 when the transcript and playback together verify a clear, complete answer. Otherwise give 0 and name the missing or unverified part.
+
+Elapsed seconds:
+Unexplained words and count:
+Where the comparison stops working:
+
+Rate each from 0 to 2 (truth: wrong/incomplete/accurate, clarity: hard/mostly clear/clear, interest: weak/some/strong). For each, cite a sentence number and opening words, plus a pause or cue, or write "playback unverified".
+Truth:
+Clarity:
+Interest:
+
+FIRST TEST
+Total: __/10
+Priority question number and cue:
+Its score and evidence or gap:
+Why it comes first:
+
+RETEST SUMMARY
+Same ten: __/10 before, __/10 after
+All fifteen after: __/15
+Priority question and change:
+Before score and sentence start or gap:
+After score and sentence start or gap:
+Remaining gaps:
+
+Aim for 12/15, no unexplained words and 180 seconds or less. Keep the actual scores, even if unchanged.

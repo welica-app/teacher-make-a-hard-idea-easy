@@ -1,0 +1,21 @@
+IDEA REVIEW
+
+AI route. Send only the filled-in public prompt below, around 300 characters. Keep private details out of every message, including names, transcripts, recordings and pupil cards. If anything private was sent, tell a trusted adult and delete the chat. Copies may remain.
+
+"Topic [topic]. Age 12. Goal [goal]. Facts and conditions [from facts.txt]. Suggest two clearer ways to teach this point, using only these facts. Keep each idea under [word limit]."
+
+No-AI route. Write two original ideas and label them as your own.
+
+PRIVATE CHECK BEFORE RECORDING
+For each idea, check facts and conditions against facts.txt, read it aloud for age 12, and check where the comparison breaks. If neither works, try again. Keep the exact prompt if using AI again.
+Idea 1 check:
+Idea 2 check:
+Less useful detail to cut:
+Facts and comparison limit kept:
+Repair and where it goes:
+
+SHORT RECORD FOR THE BOX
+Give a specific fact or audience reason for each choice.
+Exact prompt(s) or both labelled original ideas:
+Used ___ because ___.
+Rejected ___ because ___.

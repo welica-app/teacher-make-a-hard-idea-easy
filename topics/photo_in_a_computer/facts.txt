@@ -1,0 +1,39 @@
+HOW A COMPUTER HOLDS A PHOTO: FACTS
+
+Goal
+Explain positions, dimensions and number values for colour in one simple uncompressed grid.
+
+What the pupil already knows
+- Grid: it has rows and columns.
+- Pixel: one position in a digital picture grid.
+- Width and height: both can be counted in pixels.
+- Key: it tells you what a number stands for.
+
+Teaching facts
+- The example grid is 3 pixels wide and 2 pixels high, so it uses six pixels.
+- In this example, read each row from left to right, and read the rows from top to bottom.
+- The key here is 0 = black, 1 = grey, 2 = white. It is made for this example. It is not a code that all computers use.
+- Each value sets the colour of one pixel, using the key.
+- The dimensions are the width and height. They tell you where each new row starts, so the same list with a different width can show a different arrangement.
+- If you change the value at one position in this grid, one pixel changes.
+- Some real images use separate values for red, green and blue.
+
+Optional example
+Row 1: 0 1 2
+Row 2: 2 0 1
+
+Wrong idea to correct
+A photo file keeps a tiny copy of a paper photo, or a number sets the shape without its position.
+
+Limit of this example
+The grid explains the picture after the computer has decoded the file, which means turned it back into a picture. Real files can encode or compress the information, so they may not store one raw value per pixel. Use invented grey squares. You do not need a real personal photo.
+
+Check yourself
+How many pixels are in the example, and what happens if the top-left value changes from 0 to 2?
+Answer: 3 × 2 = 6 pixels. That pixel changes from black to white.
+
+Sources
+- University of Canterbury Computer Science Field Guide, Images and Colours (use for compression and the simple grid):
+https://www.csfieldguide.org.nz/en/chapters/data-representation/images-and-colours/
+- BBC transcript, bitmap image representation (use only for colour depth and image dimensions):
+https://bam.files.bbci.co.uk/bam/live/content/znp647h/transcript

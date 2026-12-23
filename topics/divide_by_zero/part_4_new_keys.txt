@@ -1,0 +1,30 @@
+PART 4: NEW KEYS
+
+Open this file only after you have tried to mark V2 with Q11 to Q15.
+
+Judge the evidence, not matching words. "Point to" describes the sentence or sentences in V2 that would teach the answer. V2 does not need to use the new numbers.
+
+Q11
+Needs: 0×7=0, not 7, and the same happens with every guess.
+Also accept: no number works for 7.
+Point to: zero times any number is zero, so it cannot give a nonzero number.
+
+Q12
+Needs: two different ordinary numbers both give zero when multiplied by zero.
+Also accept: 0×1=0 and 0×2=0.
+Point to: more than one number passes the check for 0÷0.
+
+Q13
+Needs: zero, because 9×0=0 and no other result gives zero.
+Also accept: nine groups of nothing.
+Point to: zero divided by a nonzero number is zero, because only zero passes the check.
+
+Q14
+Needs: a nonzero number divided by zero has no number that works, but zero divided by zero has too many.
+Also accept: zero choices compared with no unique choice.
+Point to: the reason given for each of the two cases.
+
+Q15
+Needs: zero groups cannot decide a unique share, so use the multiplication check.
+Also accept: Sharing zero among zero groups does not give one unique share, because any proposed share times zero gives zero.
+Point to: a sentence that limits sharing to positive numbers of groups, or tells the pupil to use multiplication for zero cases.

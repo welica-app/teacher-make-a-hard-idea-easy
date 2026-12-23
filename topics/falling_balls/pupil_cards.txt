@@ -1,0 +1,20 @@
+PUPIL CARDS
+Open this file in Part 5. All three pupils are fictional. Use only the support written on each card.
+
+CARD A-1
+Age: 9
+Question: What does it mean to let both balls go?
+Pupil's answer: "You throw one ball down. You hold the other one, and then you let it go."
+Agreed support: One labelled drawing at each of two steps, with a pause to connect them.
+
+CARD B-2
+Age: 12
+Question: A heavy ball and a light ball are let go together, from rest and from the same height. Air resistance is small enough to ignore. Which lands first?
+Pupil's answer: "The heavy ball lands first, because its weight is bigger."
+Agreed support: Two clearly labelled side-by-side cases with a prompt to compare the one changed feature.
+
+CARD C-3
+Age: 12
+Question: Do a heavy ball and a light ball always land together if they start in the same way?
+Pupil's answer: "Yes, they both land together. That always happens."
+Agreed support: Three short numbered steps, with one line of text beside each visual cue.

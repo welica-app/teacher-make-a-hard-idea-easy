@@ -1,0 +1,13 @@
+PART 3: FIRST QUESTIONS
+Open after saving V1.
+
+Q01. What is a pixel?
+Q02. What do the width and height of a picture tell me?
+Q03. How do I work out how many pixels are in the grid?
+Q04. What does the number in a square mean?
+Q05. Why does it matter where each number goes?
+Q06. What does the computer need to put the picture on the screen?
+Q07. What happens to the picture if I change just one number?
+Q08. If I only have the list of numbers, why do I need the width too?
+Q09. How can numbers show a photo with lots of colours?
+Q10. Does a real photo file always store one plain number for every pixel?

@@ -1,0 +1,33 @@
+FACTS: Why a heavy ball does not fall faster than a light one
+
+GOAL
+The pupil can predict which ball reaches the ground first when both balls start in the same way and air resistance is small enough to ignore.
+
+WHAT THE PUPIL NEEDS TO KNOW FIRST
+- Gravity: the pull that brings objects down toward Earth when they are near its surface.
+- From rest: let go without pushing or throwing.
+- Air resistance: air pushing against motion.
+- Acceleration: how quickly speed changes.
+
+TEACHING FACTS
+- In the same place, with air resistance small enough to ignore, gravity gives heavy and light objects the same downward acceleration.
+- Suppose two balls are let go together, from the same height and from rest. With air resistance small enough to ignore, they are at the same height and have the same speed at each matching moment. They reach the ground together.
+- Gravity can pull harder on a heavier ball. The heavier ball still does not speed up faster, because it also takes more force to change its motion.
+- Air resistance, different starts or different heights can change the result.
+- A hammer and a feather were once dropped on the Moon. This case shows what happens when there is very little air resistance. Use it only as a past event.
+
+COMMON WRONG IDEA
+"The heavier ball must always get to the ground first because it weighs more."
+
+LIMITS
+- Use a sketch or imagine the fall. Do not drop or throw anything.
+- Always state how the balls are let go and what the air is doing.
+- Do not compare a fall on Earth with a fall on the Moon.
+
+CHECK YOURSELF
+Question: Two balls are let go in the same place, from the same height, at the same time and without a push. There is little air resistance. When do they land? What changes if one starts higher?
+Answer: They land at the same time. If the starting heights are different, the rule no longer promises that they land together.
+
+SOURCES
+- OpenStax University Physics, Free Fall: https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall
+- NASA, Hammer Versus Feather on the Moon: https://science.nasa.gov/image-article/apod-2011-november-1-hammer-versus-feather-on-the-moon/

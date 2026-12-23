@@ -1,0 +1,9 @@
+PART 4: NEW QUESTIONS
+Open after saving V2.
+The explanation does not need to mention these exact cases. It must teach a reason or rule that you can point to.
+
+Q11. What is the same and what is different if the grid is 2 wide and 3 high, not 3 wide and 2 high?
+Q12. What happens if I swap two numbers that stand for different shades?
+Q13. What happens if I change the key so that one number means a new shade?
+Q14. What would I see if two rows had exactly the same numbers?
+Q15. How can a file use fewer bytes, which are units of storage, and still give back the picture?

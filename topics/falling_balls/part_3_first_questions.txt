@@ -1,0 +1,13 @@
+PART 3: FIRST QUESTIONS
+Open this file only after you have saved V1.
+
+Q01. Where should each ball be before it starts to fall?
+Q02. When should I let go of each ball?
+Q03. What does "from rest" mean?
+Q04. What must be true about the air for this rule to work?
+Q05. What is air resistance?
+Q06. If both balls start in the same way and the air hardly matters, which one lands first?
+Q07. While they are falling, is the heavy ball moving faster than the light one?
+Q08. Gravity pulls harder on the heavy ball. So why does it not speed up more?
+Q09. What if one ball starts higher, or I push one of them? Must they still land together?
+Q10. In real life, do heavy and light things always land together?

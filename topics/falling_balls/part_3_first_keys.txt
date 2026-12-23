@@ -1,0 +1,33 @@
+PART 3: FIRST KEYS
+Open this file only after you have tried the marking yourself.
+
+Look for evidence in the explanation. The words do not have to match. "Needs" is the least that must be there. "Also accept" is another correct way to say it.
+
+Q01. Needs: the same place and the same starting height.
+Also accept: the same gravity location and the same distance above the floor.
+
+Q02. Needs: both balls are released at the same time.
+Also accept: let go together.
+
+Q03. Needs: no movement or push at the start.
+Also accept: both start still.
+
+Q04. Needs: air resistance is absent, or small enough to ignore.
+Also accept: drag is negligible. Drag is another name for air resistance.
+
+Q05. Needs: air pushes against motion.
+Also accept: air drag can slow falls.
+
+Q06. Needs: they land together under the stated conditions.
+Also accept: they take the same time to fall.
+
+Q07. Needs: with the same start and little air resistance, both balls have the same speed at the same moment.
+
+Q08. Needs: the heavier ball is also harder to speed up, so gravity gives both balls equal acceleration.
+Also accept: the larger force is paired with a larger mass. Mass is the amount of matter in an object.
+
+Q09. Needs: the result need not match, because the starts are different.
+Also accept: landing together only follows from matching starts.
+
+Q10. Needs: the result can be different when air resistance is large enough to matter.
+Also accept: air may slow a light, wide object more.

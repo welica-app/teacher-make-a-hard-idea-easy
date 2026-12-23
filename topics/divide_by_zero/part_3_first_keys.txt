@@ -1,0 +1,45 @@
+PART 3: FIRST KEYS
+
+Open this file only after you have tried the marking yourself.
+
+Judge the evidence in the explanation. The words do not need to match the key. "Needs" gives the least that a correct answer must say. "Also accept" gives other wording that is allowed.
+
+Q01
+Needs: the result multiplied by the divisor gives back the number that was divided.
+Also accept: divisor times answer gives the starting number.
+
+Q02
+Needs: any correct example with a nonzero divisor, with multiplication used to confirm the result.
+Also accept: for example, 12÷3=4 and 3×4=12.
+
+Q03
+Needs: zero times any ordinary number equals zero.
+Also accept: it does not matter which number is tried.
+
+Q04
+Needs: zero times the guess would have to equal the nonzero number being divided.
+Also accept: 0×q would need to give back the dividend.
+
+Q05
+Needs: no guess can turn zero into a nonzero number by multiplication.
+Also accept: Every ordinary number you guess gives zero when multiplied by zero, so none gives 4.
+
+Q06
+Needs: zero times the guess would have to equal zero.
+Also accept: 0×q=0.
+
+Q07
+Needs: more than one guess works, so there is no unique quotient.
+Also accept: every ordinary number works.
+
+Q08
+Needs: the answer is zero, because only zero gives zero when it is multiplied by the nonzero divisor.
+Also accept: zero shared among any nonzero number of groups.
+
+Q09
+Needs: undefined means there is no quotient, but zero is an actual number and can be a result.
+Also accept: a result of zero must be the only number that passes the multiplication check.
+
+Q10
+Needs: ordinary division by zero has no result, and infinity is not a number that passes the ordinary multiplication check.
+Also accept: getting closer to zero does not make division by zero defined.

@@ -1,0 +1,39 @@
+WHY YOU CANNOT DIVIDE BY ZERO
+Fact sheet
+
+GOAL
+The pupil can use a multiplication check to tell three cases apart:
+- a nonzero number divided by zero
+- zero divided by zero
+- zero divided by a nonzero number
+
+WHAT THE PUPIL NEEDS TO KNOW FIRST
+- Division: in a÷b, a is divided by b. Division asks for a single result.
+- Names of the parts: in 12÷3=4, the dividend is 12, the divisor is 3 and the quotient is 4. The quotient is the result.
+- Multiplication as a check: multiplication reverses division when a quotient exists.
+- Multiplying by zero: zero times any ordinary number is zero.
+
+FACTS
+- If a÷b=q, the check is b×q=a.
+- For a nonzero number divided by zero, 0×q would have to give that nonzero number. No q does this.
+- For 0÷0, every q passes the check. This means there is no unique result, which is a result that is the only one possible.
+- Zero divided by any nonzero number is 0. This is the unique answer.
+- In ordinary arithmetic, division by zero is called undefined. This means that it gives no result. Infinity is not the answer here.
+
+COMMON WRONG IDEAS
+- Any division with a zero in it has the answer zero.
+- Dividing by zero gives infinity.
+
+LIMIT OF THE SHARING EXAMPLE
+Sharing can be a familiar way to start when the number of groups is positive. Sharing between zero groups cannot settle 0÷0 by itself. Use multiplication for all zero cases.
+
+CHECK YOUR OWN UNDERSTANDING
+Question: How are 0÷4 and 4÷0 different?
+Answer: 0÷4 is 0, because 4×0=0. 4÷0 is undefined, because zero times any number cannot give 4.
+
+SOURCES
+OpenStax Elementary Algebra 2e, Properties of Real Numbers
+https://openstax.org/books/elementary-algebra-2e/pages/1-9-properties-of-real-numbers
+
+Wolfram MathWorld, Division by Zero
+https://mathworld.wolfram.com/DivisionbyZero.html

@@ -1,0 +1,15 @@
+NEW QUESTIONS
+
+Open this file only after you save V2, the second version of your explanation. Keep these questions separate from the first set.
+
+Each question gives a new case. Your explanation does not need to mention the case. It needs to teach the rule or reason that answers it, so that you can point to that part.
+
+Q11. A pupil says 0.6 mm at the gate during the window fits the 70% because some rain fell. What does 70% mean? Explain where 0.6 mm fits.
+
+Q12. On Tuesday between 12:00 and 15:00, exactly 1 mm falls at the school gate. Does it count?
+
+Q13. On Tuesday, 2 mm falls at the school gate, but all of it falls after 15:00. Does it count?
+
+Q14. With 100 similar 70% forecasts, rain that counts falls 71 times. A pupil says the forecasts must be wrong. How would you reply?
+
+Q15. Two rain forecasts give the gate 70% with the same 1 mm rule. One covers 12:00 to 15:00, the other 15:00 to 18:00. What does each 70% mean?

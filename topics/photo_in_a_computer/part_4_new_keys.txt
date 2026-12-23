@@ -1,0 +1,22 @@
+PART 4: NEW KEYS
+Open after attempting the marking. Point to a clear clause in the explanation that gives the reason or rule.
+
+Q11. Needs: there are still six values, but rows now wrap after two, not three.
+Also accept: Both versions have six pixels. In the new grid, each row is two pixels wide instead of three.
+Look for: the rule for pixel count and where rows end.
+
+Q12. Needs: two positions change shade and the count stays the same.
+Also accept: the same number of pixels and values, in a new layout.
+Look for: each value colours its own position.
+
+Q13. Needs: all cells with that number show the new shade.
+Also accept: Every square with that number takes the new shade. All the other squares stay the same.
+Look for: the key gives each number its shade.
+
+Q14. Needs: a repeated row can appear in two different grid positions.
+Also accept: the same pattern at different heights.
+Look for: values fill the grid row by row.
+
+Q15. Needs: compression can encode the picture so it can be rebuilt, without one raw value per cell.
+Also accept: For instance, a file can record a repeated shade and how many times it repeats. The computer uses the count to rebuild the row.
+Look for: real files can be compressed.

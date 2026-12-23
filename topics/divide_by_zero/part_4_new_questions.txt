@@ -1,0 +1,15 @@
+PART 4: NEW QUESTIONS
+
+Open this file only after you have saved V2, the second version of your explanation. Keep these questions separate from Q01 to Q10.
+
+Some questions use a new example. V2 does not need to contain that example. It must teach the reason or rule that answers the question, and you must be able to point to it.
+
+Q11. I think 7÷0 is 7. How can I check whether I am right?
+
+Q12. I think 0÷0 is 1, but my friend thinks it is 2. What happens when we check both guesses?
+
+Q13. What is 0÷9, and why?
+
+Q14. 7÷0 and 0÷0 are both undefined. Do they fail for the same reason?
+
+Q15. Can I work out 0÷0 by thinking about sharing things between zero groups?

@@ -1,0 +1,33 @@
+FACTS: Why prices can rise when there is much more money
+
+GOAL
+The pupil can explain one simplified case: prices can rise when spending grows faster than the amount that can be made or offered for sale.
+
+WORDS TO KNOW FIRST
+- Price: what buyers pay for one item or service.
+- Supply: the amount available for sale.
+- Demand: buyers want something and are able to pay for it.
+- Inflation: a broad rise in the general level of prices over time.
+
+TEACHING FACTS
+- More money in people's hands may increase spending, but people can also save it.
+- Sometimes people try to buy more, but the amount available cannot keep up. Buyers then compete more for the goods, and sellers can raise prices.
+- If enough extra goods or services can be made, the pressure on prices can be smaller.
+- If this pattern is widespread, it can push up prices generally.
+- One item or one price rise is not enough evidence of inflation.
+
+LIMITS
+- This is a simplified explanation that starts with demand. It does not say that more money always makes prices rise, or that every price rises.
+- You may use a fictional market with limited stock and several willing buyers, but only as a comparison. Say clearly that one product at one stall does not prove inflation across an economy.
+- Numbers are optional.
+
+WRONG IDEA TO WATCH FOR
+"Prices double as soon as everyone has twice the money." This ignores spending and supply.
+
+CHECK YOUR OWN UNDERSTANDING
+Question: People save all their added money and spending does not rise. Does this simplified explanation give a new reason for prices to rise?
+Answer: No. Without more spending, there is no new upward pressure from this cause.
+
+SOURCES
+- Federal Reserve Bank of St. Louis, Money and Inflation Explained: https://www.stlouisfed.org/education/feducation-video-series/money-and-inflation-explained
+- Reserve Bank of Australia, Causes of Inflation: https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html
